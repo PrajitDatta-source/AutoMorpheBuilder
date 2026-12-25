@@ -346,52 +346,58 @@
   },
   "jasonwu1994/Gboard-patches": {
     "com.google.android.inputmethod.latin": {
-      "AI Writing Tools": true,
-      "Add Gboard Signature Bypass": true,
-      "Advanced Voice Typing": true,
-      "Backup & Restore": true,
-      "Clipboard Custom Character Limit": true,
-      "Clipboard Enhancements": true,
-      "Close Proactive Suggestions": true,
-      "Custom Symbols": true,
-      "Custom Theme": true,
-      "Developer options": true,
       "Dictionaries & Predictions": true,
       "Emoji Kitchen Browse": true,
-      "Emojis, stickers & GIFs Tab Order": true,
-      "Enable Inline Autofill Suggestions": true,
-      "Enable OCR / Scan Text": true,
-      "Enable accessibility layout": true,
+      "Keypress Vibration Intensity Control": true,
+      "Zhuyin Slide Input": true,
+      "English QWERTY Up-Flick Uppercase": true,
+      "Hide Long-Press Accents": true,
+      "Long-Press Editing Shortcuts": true,
+      "G Logo on Spacebar": true,
+      "Incognito Mode Toggle": true,
+      "Toolbar Editing Buttons": true,
+      "Floating Web Search": true,
+      "Simple Calculator": true,
+      "Swipe Down to Dismiss Keyboard": true,
+      "Shift + Backspace Forward Delete": true,
+      "Advanced Voice Typing": true,
+      "Use Bluetooth Microphone": true,
       "Enable cursor trackpad mode": true,
       "Enable split keyboard": true,
-      "English QWERTY Up-Flick Uppercase": true,
-      "FTP Server": true,
-      "Floating Web Search": true,
+      "Enable accessibility layout": true,
+      "Rounded Keyboard Panel": false,
       "Frosted Glass": false,
-      "G Logo on Spacebar": true,
+      "Top Toolbar Item Count": true,
+      "Close Proactive Suggestions": true,
+      "Custom Theme": true,
+      "Zhuyin Quick Traditional/Simplified Toggle": true,
+      "Custom Symbols": true,
+      "Snippets & Scripts": true,
+      "Second Toolbar Row": true,
+      "Developer options": true,
+      "Backup & Restore": true,
+      "Emojis, stickers & GIFs Tab Order": true,
+      "Clipboard Enhancements": true,
+      "Clipboard Custom Character Limit": true,
+      "Web Clipboard": true,
+      "FTP Server": true,
+      "Enable Inline Autofill Suggestions": true,
       "Grammar Checker": true,
-      "Hide Long-Press Accents": true,
-      "Incognito Mode Toggle": true,
       "Inline Suggestions": true,
       "Key Shape Selection": true,
-      "Keypress Vibration Intensity Control": true,
-      "Latin Globe Key Ignore Interval": true,
-      "Long-Press Editing Shortcuts": true,
-      "Package Rename": true,
-      "Rounded Keyboard Panel": false,
-      "Second Toolbar Row": true,
+      "AI Writing Tools": true,
+      "Enable OCR / Scan Text": true,
       "Settings Homepage Override": true,
-      "Shift + Backspace Forward Delete": true,
-      "Simple Calculator": true,
-      "Snippets & Scripts": true,
-      "Swipe Down to Dismiss Keyboard": true,
-      "Toolbar Editing Buttons": true,
-      "Top Toolbar Item Count": true,
-      "Use Bluetooth Microphone": true,
-      "Web Clipboard": true,
+      "Latin Globe Key Ignore Interval": true,
       "Zhuyin Bottom Row Key Sizes": true,
-      "Zhuyin Quick Traditional/Simplified Toggle": true,
-      "Zhuyin Slide Input": true
+      "Package Rename": true,
+      "Add Gboard Signature Bypass": true
+    }
+  },
+  "lunar-os/coloros17-gboard-patches": {
+    "com.google.android.inputmethod.latin": {
+      "ColorOS 17 UI & Glass": true,
+      "Package Rename": false
     }
   },
   "crimera/piko": {
@@ -977,22 +983,11 @@
       "Spoof idle data sharing": true,
       "Unlock premium": true
     },
-    "com.jndapp.glass.widgets": {
-      "Disable Play Store updates": false,
-      "Override certificate pinning": false,
-      "Unlock premium": true
-    },
     "com.sparkine.widgets": {
       "Disable Play Store updates": true,
       "Fix weather": true,
       "Override certificate pinning": false,
       "Unlock premium": true
-    }
-  },
-  "lunar-os/coloros17-gboard-patches": {
-    "com.google.android.inputmethod.latin": {
-      "ColorOS 17 UI & Glass": true,
-      "Package Rename": false
     }
   }
 }
